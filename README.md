@@ -1348,3 +1348,4 @@ console.log(responsedata1);  // Pramod
 
 - **Chapter 05: Increment, Decrement and Nullish** continues.
 - Then TypeScript, then Playwright.
+Thank you
