@@ -1,6 +1,10 @@
 # Learn JavaScript, TypeScript & Playwright (4x)
 
+<<<<<<< HEAD
 ![Learn JavaScript, TypeScript & Playwright: chapter by chapter, built for testers](assets/images/banner.png)
+=======
+![Learn JavaScript, TypeScript & Playwright: chapter by chapter, built for testers](https://github.com/spadmasa/LearnJSTSPlaywright4x/raw/main/assets/images/banner.png)
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6%2B-yellow)
 ![Node.js](https://img.shields.io/badge/Node.js-18%2B-green)
@@ -50,6 +54,7 @@ A chapter-by-chapter learning repo for testers moving into JavaScript, TypeScrip
   - [38: Pre vs Post Increment and Decrement](#38-pre-vs-post-increment-and-decrement)
   - [40: Increment Interview Questions](#40-increment-interview-questions)
   - [45: Nullish Coalescing (??)](#45-nullish-coalescing-)
+<<<<<<< HEAD
 - [Chapter 06: if, else and else if](#chapter-06-if-else-and-else-if)
   - [46: if and else](#46-if-and-else)
   - [47: Nested if](#47-nested-if)
@@ -192,6 +197,8 @@ A chapter-by-chapter learning repo for testers moving into JavaScript, TypeScrip
 - [Chapter 35: Abstract Classes](#chapter-35-abstract-classes)
   - [239: Abstract Classes](#239-abstract-classes)
 - [Learning Notes](#learning-notes)
+=======
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 - [Coming Up](#coming-up)
 
 ---
@@ -204,6 +211,7 @@ flowchart LR
     C1 --> C2["02 Keywords and Identifiers<br/>var/let/const, naming, comments"]:::done
     C2 --> C3["03 Literals<br/>null, undefined, numbers, BigInt"]:::done
     C3 --> C4["04 Operators<br/>comparison, logical, ternary, typeof"]:::done
+<<<<<<< HEAD
     C4 --> C5["05 Increment, Decrement, Nullish<br/>++, --, ??"]:::done
     C5 --> C6["06 if / else<br/>nested, else if ladder"]:::done
     C6 --> C7["07 switch<br/>break, fall-through, switch (true)"]:::done
@@ -235,6 +243,11 @@ flowchart LR
     C32 --> C33["33 Generics<br/>functions, classes"]:::done
     C33 --> C34["34 Access Modifiers<br/>public, private, protected"]:::done
     C34 --> C35["35 Abstract Classes"]:::progress
+=======
+    C4 --> C5["05 Increment, Decrement, Nullish<br/>++, --, ??"]:::progress
+    C5 --> TS["TypeScript"]:::planned
+    TS --> PW["Playwright"]:::planned
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 
     classDef done fill:#d1fae5,stroke:#059669,color:#064e3b
     classDef progress fill:#fef3c7,stroke:#d97706,color:#78350f
@@ -247,6 +260,7 @@ flowchart LR
 
 | # | Chapter | Folder | Status | What you learn |
 |:--|:--------|:-------|:------:|:---------------|
+<<<<<<< HEAD
 | 00 | Prompt Engineering | [00_chapter_Prompt_Eng](00_chapter_Prompt_Eng/) | ✅ Done | RICE-POT prompts, anti-hallucination rules, the Selenium framework a prompt generated |
 | 01 | JavaScript Basics | [01_chapter_JS_Basics](01_chapter_JS_Basics/) | ✅ Done | Running a file with Node, `console.log`, arithmetic expressions |
 | 02 | Keywords and Identifiers | [02_chapter_JS_Keywrods_Identifiers](02_chapter_JS_Keywrods_Identifiers/) | ✅ Done | How V8 runs code, `var`/`let`/`const`, identifier rules, naming conventions, comments |
@@ -283,6 +297,14 @@ flowchart LR
 | 33 | Generics | [33_OOPs_Generic](33_OOPs_Generic/) | ✅ Done | Generic functions `<T>`, generic classes, typed API response wrapper, `!` non-null assertion |
 | 34 | Access Modifiers | [34_private_public_protected](34_private_public_protected/) | ✅ Done | `public`, `private`, `protected`, a protected `BasePage`, `private readonly` config |
 | 35 | Abstract Classes | [35_TS_Abstract_Class](35_TS_Abstract_Class/) | 🟡 In progress | `abstract` classes and methods, ready-made methods in the same parent |
+=======
+| 00 | Prompt Engineering | [Selenium_Framework](Selenium_Framework/) | ✅ Done | RICE-POT prompts, anti-hallucination rules, the Selenium framework a prompt generated |
+| 01 | JavaScript Basics | [01_chapter_Javascript_Basics](01_chapter_Javascript_Basics/) | ✅ Done | Running a file with Node, `console.log`, arithmetic expressions |
+| 02 | Keywords and Identifiers | [02_chapter_Javascript_Keywords_Indentifiers](02_chapter_Javascript_Keywords_Indentifiers/) | ✅ Done | How V8 runs code, `var`/`let`/`const`, identifier rules, naming conventions, comments |
+| 03 | Literals | [03_chapter_JS_Literals](03_chapter_JS_Literals/) | ✅ Done | `typeof`, `null` vs `undefined`, number bases, exponents, numeric separators, BigInt, `Infinity`, `NaN` |
+| 04 | Operators | [04_chapter_JS_Operators](04_chapter_JS_Operators/) | ✅ Done | Data types, assignment, arithmetic, `==` vs `===`, `&&` `\|\|` `!`, coercion traps, strings and template literals, ternary, `typeof` |
+| 05 | Increment, Decrement and Nullish | [05_chapter_JS_Incre_decre_Op](05_chapter_JS_Incre_decre_Op/) | 🟡 In progress | `++a` vs `a++`, `--a` vs `a--`, step-by-step interview questions, `??` |
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 
 ---
 
@@ -292,6 +314,7 @@ flowchart LR
 LearnJSTSPlaywright4x/
 ├── README.md
 ├── .gitignore
+<<<<<<< HEAD
 ├── package.json                            # One dependency: prompt-sync (chapter 08)
 ├── tsconfig.json                           # TypeScript settings (tsc --init defaults, strict)
 ├── package-lock.json
@@ -315,6 +338,26 @@ LearnJSTSPlaywright4x/
 │   ├── 01_HelloWorld.js                    # First program: console.log
 │   └── 02_Math.js                          # Arithmetic expressions
 ├── 02_chapter_JS_Keywrods_Identifiers/
+=======
+├── assets/images/                          # Banner and chapter cheat-sheet images used in this README
+├── Selenium_Framework/                     # Chapter 00: Prompt Engineering + the framework the prompt produced
+│   ├── 00_RICE_POT_FullForm.md             # What each RICE-POT letter means
+│   ├── 01_RICE_POT_Prompt.md               # Worked prompt: Salesforce login (Selenium + TestNG)
+│   ├── 02_Problem_Statement.md             # The objective the prompt solves
+│   ├── 03_Anti_Haluncinations.md           # Version anchors, negative constraints, self-checks
+│   ├── 04_RICE_POT_Generic_QA_Template.md  # Reusable template: test plans, cases, automation
+│   ├── pom.xml                             # Maven build (Java 17, Selenium 4.27, TestNG 7.10)
+│   ├── testng.xml                          # TestNG suite: ValidLoginTest + InvalidLoginTest
+│   └── src/
+│       ├── main/java/com/salesforce/pages/LoginPage.java              # Page Object (PageFactory + @FindBy XPath)
+│       └── test/java/com/salesforce/
+│           ├── base/BaseTest.java                                     # WebDriver setup / teardown
+│           └── tests/ValidLoginTest.java, InvalidLoginTest.java        # Login test cases
+├── 01_chapter_Javascript_Basics/
+│   ├── 01_HelloWorld.js                    # First program: console.log
+│   └── 02_Maths.js                         # Arithmetic expressions
+├── 02_chapter_Javascript_Keywords_Indentifiers/
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 │   ├── 03_js_engine.js                     # How V8 runs a file, hot code and JIT
 │   ├── 04_letengine.js                     # Smallest program: one let declaration
 │   ├── 05_KW_IND.js                        # Keyword vs identifier: var, let, const
@@ -323,12 +366,18 @@ LearnJSTSPlaywright4x/
 │   ├── 08_Comments.js                      # Single-line, multi-line and JSDoc comments
 │   └── 09_IQ.js                            # Interview drill: valid vs invalid identifiers
 ├── 03_chapter_JS_Literals/
+<<<<<<< HEAD
 │   ├── 10_Literal.js                       # A literal is the value you write: let a = 10
 │   ├── 11_Numberal.js                      # String, number, boolean, null literals + typeof
+=======
+│   ├── 10_Literals.js                      # A literal is the value you write: let a = 10
+│   ├── 11_Typeof.js                        # String, number, boolean, null literals + typeof
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 │   ├── 12_Null_Undefined.js                # null vs undefined, typeof null is "object"
 │   ├── 13_Null.js                          # Practice: a null and an undefined variable
 │   ├── 14_Literals.js                      # Integers, hex, octal, exponent literals
 │   ├── 15_Number.js                        # Binary, octal, hex, floats, exponential notation
+<<<<<<< HEAD
 │   ├── 16_Numbers_PART2.js                 # Numeric separators (1_000_000) and BigInt
 │   ├── 17_Special.js                       # Infinity, -Infinity, NaN
 │   └── 18_undefined.js                     # Practice: undefined vs null
@@ -339,6 +388,18 @@ LearnJSTSPlaywright4x/
 │   ├── 22_Comparsion_Op.js                 # == vs ===, != vs !==
 │   ├── 23_Logical_Op.js                    # && || !
 │   ├── 24_Confusing_Comparsion.js          # "" == 0, "0" == 0, "" == "0"
+=======
+│   ├── 16_Numbers_Part2.js                 # Numeric separators (1_000_000) and BigInt
+│   ├── 17_Special.js                       # Infinity, -Infinity, NaN
+│   └── 18_Undefined.js                     # Practice: undefined vs null
+├── 04_chapter_JS_Operators/
+│   ├── 19_Arch.js                          # Anatomy of an expression, JS data types
+│   ├── 20_Assignment_Op.js                 # = and reassigning a variable
+│   ├── 21_Arithmetic_Op.js                 # + - * / % ** and the odd/even check
+│   ├── 22_Comparison_Op.js                 # == vs ===, != vs !==
+│   ├── 23_Logical_Op.js                    # && || !
+│   ├── 24_Confusing_Comparison.js          # "" == 0, "0" == 0, "" == "0"
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 │   ├── 25_CC.js                            # (empty, work in progress)
 │   ├── 26_Question.js                      # Quiz: != vs !==, and why !=== does not exist
 │   ├── 27_String.js                        # + and += on strings, console.log with commas
@@ -352,6 +413,7 @@ LearnJSTSPlaywright4x/
 │   ├── 35_IQ.js                            # Chained ternary: HTTP status categories
 │   ├── 36_IQ.js                            # Chained ternary: temperature bands
 │   └── 37_TypeOf.js                        # typeof on strings and numbers
+<<<<<<< HEAD
 ├── 05_chapter_JS_Incre_Decr_Op/
 │   ├── 38_ID_Op.js                         # Pre-increment: ++a
 │   ├── 39_ID.js                            # Post-increment: a++
@@ -603,12 +665,24 @@ LearnJSTSPlaywright4x/
 │   └── 238_Readonly.ts                     # private readonly config fields
 └── 35_TS_Abstract_Class/
     └── 239_AC.ts                           # abstract BaseTest, concrete UITest
+=======
+└── 05_chapter_JS_Incre_decre_Op/
+    ├── 38_ID_Op.js                         # Pre-increment: ++a
+    ├── 39_ID.js                            # Post-increment: a++
+    ├── 40_IQ.js                            # ++a + a
+    ├── 41_IQ.js                            # ++a + a + a++
+    ├── 42_IQ.js                            # i++ + ++i
+    ├── 43_De.js                            # Pre-decrement: --a
+    ├── 44_IQ.js                            # Post-decrement: a--
+    └── 45_Nullish.js                       # ?? : fallback only for null / undefined
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 ```
 
 ---
 
 ## Getting Started
 
+<<<<<<< HEAD
 You only need [Node.js](https://nodejs.org/) 18 or newer. Chapter 08 uses one npm package ([prompt-sync](https://www.npmjs.com/package/prompt-sync)), so run `npm install` once after cloning.
 
 ```bash
@@ -620,6 +694,18 @@ node 01_chapter_JS_Basics/01_HelloWorld.js  # Hello World!
 ```
 
 Every `.js` lesson runs the same way: `node <chapter folder>/<file>.js`. The `.spec.ts` files in Chapter 21 run with Playwright instead (see lesson 164). Chapter 24 is its own Playwright project: `cd 24_Playwright && npm install && npx playwright install && npx playwright test`. The `.ts` lessons in Chapters 30 to 35 run directly on Node 22 (`node 31_Typescript/214.ts`), or compile them first with `tsc` (lesson 213). Files with an `enum` need `node --experimental-transform-types` (lesson 228).
+=======
+You only need [Node.js](https://nodejs.org/) 18 or newer. No `npm install` yet.
+
+```bash
+git clone https://github.com/spadmasa/LearnJSTSPlaywright4x.git
+cd LearnJSTSPlaywright4x
+node --version                                          # v18+ (tested on v22)
+node 01_chapter_Javascript_Basics/01_HelloWorld.js      # Hello World!
+```
+
+Every lesson file runs the same way: `node <chapter folder>/<file>.js`.
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 
 ---
 
@@ -634,9 +720,15 @@ Every `.js` lesson runs the same way: `node <chapter folder>/<file>.js`. The `.s
 **Why:** A one-line prompt like "write Selenium code" gets you outdated APIs and invented methods; RICE-POT plus explicit anti-hallucination rules pins the model to real versions, real patterns, and a fixed output shape.
 
 **Q&A: why use this?**
+<<<<<<< HEAD
 - **Q: When do I reach for it?** A: Any time you ask an AI for a framework, test plan, or test cases. The [generic QA template](00_chapter_Prompt_Eng/04_RICE_POT_Generic_QA_Template.md) covers all four task types.
 - **Q: What does it replace?** A: Ad-hoc, one-line prompts that leave the model to guess your stack, your versions, and what "done" looks like.
 - **Q: What's the gotcha?** A: A well-structured prompt can still produce invented APIs. Pin library versions and add "do NOT" rules ([03_Anti_Hallucinations.md](00_chapter_Prompt_Eng/03_Anti_Hallucinations.md)), then review the code before trusting it.
+=======
+- **Q: When do you reach for it?** A: Any time you ask an AI for a framework, test plan, or test cases. The [generic QA template](Selenium_Framework/04_RICE_POT_Generic_QA_Template.md) covers all four task types.
+- **Q: What does it replace?** A: Ad-hoc, one-line prompts that leave the model to guess your stack, your versions, and what "done" looks like.
+- **Q: What's the gotcha?** A: A well-structured prompt can still produce invented APIs. Pin library versions and add "do NOT" rules ([03_Anti_Haluncinations.md](Selenium_Framework/03_Anti_Haluncinations.md)), then review the code before trusting it.
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 
 ```mermaid
 flowchart LR
@@ -649,7 +741,11 @@ flowchart LR
     V -->|Yes| F[Selenium_Framework/]
 ```
 
+<<<<<<< HEAD
 The anti-hallucination block from [03_Anti_Hallucinations.md](00_chapter_Prompt_Eng/03_Anti_Hallucinations.md), ready to paste under any RICE-POT prompt:
+=======
+The anti-hallucination block from [03_Anti_Haluncinations.md](Selenium_Framework/03_Anti_Haluncinations.md), ready to paste under any RICE-POT prompt:
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 
 ```markdown
 Role: Senior SDET Automation Architect.
@@ -665,7 +761,11 @@ Constraints & Anti-Hallucination Rules:
 4. Completeness: Ensure all import statements are fully qualified and valid.
 ```
 
+<<<<<<< HEAD
 The full result of this prompt lives in [Selenium_Framework/](00_chapter_Prompt_Eng/Selenium_Framework/README.md).
+=======
+The full result of this prompt lives in [Selenium_Framework/](Selenium_Framework/).
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 
 ---
 
@@ -680,7 +780,11 @@ The full result of this prompt lives in [Selenium_Framework/](00_chapter_Prompt_
 **Why:** Before variables, functions, or Playwright, you need one reliable way to see what your code is doing, and `console.log` is that tool.
 
 **Q&A: why use this?**
+<<<<<<< HEAD
 - **Q: When do I reach for it?** A: Whenever you want to see a value while learning or debugging. In Playwright tests it is the first debugging tool you will use, long before the trace viewer.
+=======
+- **Q: When do you reach for it?** A: Whenever you want to see a value while learning or debugging. In Playwright tests it is the first debugging tool you will use, long before the trace viewer.
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 - **Q: What does it replace?** A: Java's `System.out.println` or Python's `print`. Same idea, but JavaScript needs no class and no `main` method: one line is a whole program.
 - **Q: What's the gotcha?** A: Where the output lands depends on where the code runs. With `node` it prints to your terminal; inside the browser (for example in Playwright's `page.evaluate`) it prints to the browser's DevTools console instead.
 
@@ -696,12 +800,20 @@ sequenceDiagram
 ```
 
 ```js
+<<<<<<< HEAD
 // 01_chapter_JS_Basics/01_HelloWorld.js
+=======
+// 01_chapter_Javascript_Basics/01_HelloWorld.js
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 console.log("Hello World!");
 ```
 
 ```bash
+<<<<<<< HEAD
 $ node 01_chapter_JS_Basics/01_HelloWorld.js
+=======
+$ node 01_chapter_Javascript_Basics/01_HelloWorld.js
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 Hello World!
 ```
 
@@ -712,7 +824,11 @@ Hello World!
 **Why:** Tests constantly compute expected values (cart totals, row counts, page numbers), so you need to know how JavaScript does arithmetic before you assert on it.
 
 **Q&A: why use this?**
+<<<<<<< HEAD
 - **Q: When do I reach for it?** A: Calculating an expected value inside a test, for example `expect(total).toBe(price * qty)` instead of hard-coding the answer.
+=======
+- **Q: When do you reach for it?** A: Calculating an expected value inside a test, for example `expect(total).toBe(price * qty)` instead of hard-coding the answer.
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 - **Q: What does it replace?** A: Working numbers out by hand or in a calculator and pasting them into test data, which breaks as soon as the inputs change.
 - **Q: What's the gotcha?** A: `+` is overloaded. If either side is a string it concatenates: `"1" + 2` gives `"12"`. Also, every JavaScript number is a 64-bit float, so `0.1 + 0.2` prints `0.30000000000000004`.
 
@@ -726,13 +842,21 @@ flowchart LR
 ```
 
 ```js
+<<<<<<< HEAD
 // 01_chapter_JS_Basics/02_Math.js
+=======
+// 01_chapter_Javascript_Basics/02_Maths.js
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 console.log(1+2);
 console.log(2*2);
 ```
 
 ```bash
+<<<<<<< HEAD
 $ node 01_chapter_JS_Basics/02_Math.js
+=======
+$ node 01_chapter_Javascript_Basics/02_Maths.js
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 3
 4
 ```
@@ -757,7 +881,11 @@ $ node 01_chapter_JS_Basics/02_Math.js
 **Why:** Knowing that JavaScript is compiled just in time, not read line by line, explains why a single syntax error stops the whole file and why loops get faster the longer they run.
 
 **Q&A: why use this?**
+<<<<<<< HEAD
 - **Q: When do I reach for it?** A: When a file fails with `SyntaxError` and nothing prints, not even the `console.log` on line 1. V8 parses the entire file before it runs any of it.
+=======
+- **Q: When do you reach for it?** A: When a file fails with `SyntaxError` and nothing prints, not even the `console.log` on line 1. V8 parses the entire file before it runs any of it.
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 - **Q: What does it replace?** A: The idea that JavaScript is "just interpreted". V8 interprets first, then optimises the hot paths, and drops back to the interpreter (deoptimises) if its assumptions about your values break.
 - **Q: What's the gotcha?** A: The hot-code loop in `03_js_engine.js` is commented out for a reason: 100,000 iterations, each calling `console.log` twice, floods the terminal. It also calls `badCodeFn()` before the function is written, which works because function declarations are hoisted.
 
@@ -773,7 +901,11 @@ flowchart LR
 ```
 
 ```js
+<<<<<<< HEAD
 // 02_chapter_JS_Keywrods_Identifiers/03_js_engine.js
+=======
+// 02_chapter_Javascript_Keywords_Indentifiers/03_js_engine.js
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 let a = 10;
 console.log(a);
 
@@ -789,7 +921,11 @@ console.log(a);
 ```
 
 ```bash
+<<<<<<< HEAD
 $ node 02_chapter_JS_Keywrods_Identifiers/03_js_engine.js
+=======
+$ node 02_chapter_Javascript_Keywords_Indentifiers/03_js_engine.js
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 10
 ```
 
@@ -804,7 +940,11 @@ $ node 02_chapter_JS_Keywrods_Identifiers/03_js_engine.js
 **Why:** Every variable in a test (a URL, a timeout, an expected value) starts with one of these three keywords, so choosing between them is the first decision you make on every line.
 
 **Q&A: why use this?**
+<<<<<<< HEAD
 - **Q: When do I reach for it?** A: `let` for values that change, `const` for values that are never reassigned (URLs, timeouts, config), `var` only when reading older code. The lesson's rule of thumb for QA scripts: `let` about 96%, `const` about 3%, `var` about 1%.
+=======
+- **Q: When do you reach for it?** A: `let` for values that change, `const` for values that are never reassigned (URLs, timeouts, config), `var` only when reading older code. The lesson's rule of thumb for QA scripts: `let` about 96%, `const` about 3%, `var` about 1%.
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 - **Q: What does it replace?** A: `var` was the only option before ES6 (2015). `var` is function-scoped and can be declared twice; `let` and `const` are block-scoped and a second declaration in the same scope is a `SyntaxError`.
 - **Q: What's the gotcha?** A: `const` blocks reassignment, not change: `const arr = []; arr.push(1)` is fine. Reassigning a `const` throws `TypeError: Assignment to constant variable.`
 
@@ -826,7 +966,11 @@ flowchart TD
 | Use before the declaration line | `undefined` | ❌ `ReferenceError` | ❌ `ReferenceError` |
 
 ```js
+<<<<<<< HEAD
 // 02_chapter_JS_Keywrods_Identifiers/05_KW_IND.js
+=======
+// 02_chapter_Javascript_Keywords_Indentifiers/05_KW_IND.js
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 var v = 10;   // keyword: var,   identifier: v
 let l = 10;   // keyword: let,   identifier: l
 const c = 10; // keyword: const, identifier: c
@@ -843,7 +987,11 @@ const c = 10; // keyword: const, identifier: c
 **Why:** Breaking a rule is a `SyntaxError`, and because V8 parses the whole file first, one bad name stops the entire file from running.
 
 **Q&A: why use this?**
+<<<<<<< HEAD
 - **Q: When do I reach for it?** A: Every time you name something. Check three things: the first character is a letter, `_` or `$`; the rest are letters, digits, `_` or `$`; the name is not a reserved word.
+=======
+- **Q: When do you reach for it?** A: Every time you name something. Check three things: the first character is a letter, `_` or `$`; the rest are letters, digits, `_` or `$`; the name is not a reserved word.
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 - **Q: What does it replace?** A: Nothing new if you know Java: the rules are nearly identical. Even `$` and `_` on their own are legal names (`var $ = 10; var _ = 10;`).
 - **Q: What's the gotcha?** A: Names are case sensitive, so `Name` and `name` are two different variables. And the error rarely says "bad name": `var 45 = 34` throws `SyntaxError: Unexpected number`.
 
@@ -859,7 +1007,11 @@ flowchart TD
 ```
 
 ```js
+<<<<<<< HEAD
 // 02_chapter_JS_Keywrods_Identifiers/06_KW_IND_Rules.js (excerpt)
+=======
+// 02_chapter_Javascript_Keywords_Indentifiers/06_KW_IND_Rules.js (excerpt)
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 var a = 10;
 var $ = 10;               // $ alone is a valid name
 var _a = 23;
@@ -883,7 +1035,11 @@ var pramod$dutta = "hello";
 **Why:** The engine accepts all of them; people reading your test need the casing to tell a class from a variable from a fixed config value at a glance.
 
 **Q&A: why use this?**
+<<<<<<< HEAD
 - **Q: When do I reach for it?** A: camelCase for almost everything (`userName`, `isLoggedIn`), PascalCase for Page Object classes (`LoginPage`), SCREAMING_SNAKE_CASE for values that never change (`BASE_URL`, `MAX_RETRIES`).
+=======
+- **Q: When do you reach for it?** A: camelCase for almost everything (`userName`, `isLoggedIn`), PascalCase for Page Object classes (`LoginPage`), SCREAMING_SNAKE_CASE for values that never change (`BASE_URL`, `MAX_RETRIES`).
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 - **Q: What does it replace?** A: Hungarian notation (`strName`, `bActive`, `nCount`), an older style that put the type in the name. TypeScript types do that job now, so modern style guides avoid it.
 - **Q: What's the gotcha?** A: Conventions are not enforced. `This_is_a_very_long_name_variable` runs fine; only a linter (ESLint's `camelcase` rule) or a code review will catch it.
 
@@ -904,7 +1060,11 @@ flowchart LR
 | Hungarian | `bActive` | Legacy code only |
 
 ```js
+<<<<<<< HEAD
 // 02_chapter_JS_Keywrods_Identifiers/07_IND_Rules2.js (excerpt)
+=======
+// 02_chapter_Javascript_Keywords_Indentifiers/07_IND_Rules2.js (excerpt)
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 let userName = "camelCase";          // 1. camelCase
 let isLoggedIn = true;
 
@@ -927,7 +1087,11 @@ let bActive = true;
 **Why:** Comments explain why code exists, and commenting out a line is the fastest way to switch it off while debugging a test.
 
 **Q&A: why use this?**
+<<<<<<< HEAD
 - **Q: When do I reach for it?** A: To explain intent, to switch a line off temporarily (`Cmd + /` on Mac, `Ctrl + /` on Windows and Linux in VS Code), and to add JSDoc to functions other people will call.
+=======
+- **Q: When do you reach for it?** A: To explain intent, to switch a line off temporarily (`Cmd + /` on Mac, `Ctrl + /` on Windows and Linux in VS Code), and to add JSDoc to functions other people will call.
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 - **Q: What does it replace?** A: Nothing new if you know Java: the same `//`, `/* */` and `/** */` syntax. Javadoc becomes JSDoc.
 - **Q: What's the gotcha?** A: Block comments do not nest. In `/* outer /* inner */ still code */` the comment ends at the first `*/`, so `still code */` is parsed as code and throws a `SyntaxError`.
 
@@ -940,7 +1104,11 @@ flowchart LR
 ```
 
 ```js
+<<<<<<< HEAD
 // 02_chapter_JS_Keywrods_Identifiers/08_Comments.js
+=======
+// 02_chapter_Javascript_Keywords_Indentifiers/08_Comments.js
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 // This is a single-line comment, it will be ignored
 // this line will not be executed
 
@@ -966,7 +1134,11 @@ var g = 10; // cmd + /, ctrl + /
 **Why:** These questions check whether you know the actual rule or only the everyday cases, and the edge cases (Unicode, escapes) are where people get caught.
 
 **Q&A: why use this?**
+<<<<<<< HEAD
 - **Q: When do I reach for it?** A: Before an interview, or when a reviewer asks "is that even legal?". Run `node 02_chapter_JS_Keywrods_Identifiers/09_IQ.js`: it exits silently, which proves every uncommented line is valid.
+=======
+- **Q: When do you reach for it?** A: Before an interview, or when a reviewer asks "is that even legal?". Run `node 02_chapter_Javascript_Keywords_Indentifiers/09_IQ.js`: it exits silently, which proves every uncommented line is valid.
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 - **Q: What does it replace?** A: Memorising a list. It is the same rule as lesson 06, applied to Unicode: `café` and `变量` are valid because `é` and `变` count as letters.
 - **Q: What's the gotcha?** A: `let A = ...` declares a variable named `A`, because the escape is decoded before the name is checked. And `Function` is a built-in, not a reserved word: `let Function = "x"` runs and shadows the global. Reserved words such as `class` or `let` are the ones that fail.
 
@@ -986,7 +1158,11 @@ flowchart LR
 ```
 
 ```js
+<<<<<<< HEAD
 // 02_chapter_JS_Keywrods_Identifiers/09_IQ.js (excerpt)
+=======
+// 02_chapter_Javascript_Keywords_Indentifiers/09_IQ.js (excerpt)
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 let validName = "starts with letter";
 let _private = "starts with underscore";
 let $jquery = "starts with dollar sign";
@@ -1019,7 +1195,11 @@ let A = "Unicode escape for A";  // this variable is named A
 **Why:** Test data is full of literals (usernames, expected counts, flags), and `typeof` is the quickest way to check that a value read from a page or an API is the type you think it is.
 
 **Q&A: why use this?**
+<<<<<<< HEAD
 - **Q: When do I reach for it?** A: When an assertion fails and you suspect a type mismatch, for example a count read from the page is `"5"` (string), not `5` (number). `console.log(typeof value)` settles it in one line.
+=======
+- **Q: When do you reach for it?** A: When an assertion fails and you suspect a type mismatch, for example a count read from the page is `"5"` (string), not `5` (number). `console.log(typeof value)` settles it in one line.
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 - **Q: What does it replace?** A: Java's typed declarations (`String name = "pramod";`). In JavaScript the variable has no type, the value does, and `typeof` reads it at runtime.
 - **Q: What's the gotcha?** A: `typeof null` is `"object"`, a bug from the first version of JavaScript that can never be fixed without breaking old websites. Also, `'single'` and `"double"` quotes make exactly the same string.
 
@@ -1035,7 +1215,11 @@ flowchart LR
 ```
 
 ```js
+<<<<<<< HEAD
 // 03_chapter_JS_Literals/11_Numberal.js
+=======
+// 03_chapter_JS_Literals/11_Typeof.js
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 let age = "pramod";     // string literal
 let age2 = 'pramod';    // same string, single quotes
 let isStudent = true;   // boolean literal
@@ -1051,7 +1235,11 @@ console.log(typeof nullValue);      // object
 console.log(typeof undefinedValue); // undefined
 ```
 
+<<<<<<< HEAD
 `10_Literal.js` is the one-line version: in `let a = 10;` the literal is `10`.
+=======
+`10_Literals.js` is the one-line version: in `let a = 10;` the literal is `10`.
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 
 ### 12: null vs undefined
 
@@ -1062,7 +1250,11 @@ console.log(typeof undefinedValue); // undefined
 **Why:** Both show up whenever a value might be missing (an optional field in an API response, an attribute that is not on the element), and they behave differently in comparisons.
 
 **Q&A: why use this?**
+<<<<<<< HEAD
 - **Q: When do I reach for it?** A: Assign `null` when you mean "no value, on purpose" (`let profilePicture = null`). Leave `undefined` to JavaScript. In Playwright, `locator.getAttribute('href')` resolves to `null` when the attribute is missing.
+=======
+- **Q: When do you reach for it?** A: Assign `null` when you mean "no value, on purpose" (`let profilePicture = null`). Leave `undefined` to JavaScript. In Playwright, `locator.getAttribute('href')` resolves to `null` when the attribute is missing.
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 - **Q: What does it replace?** A: Java has only `null`. JavaScript splits "not set yet" (`undefined`) from "deliberately empty" (`null`).
 - **Q: What's the gotcha?** A: `null == undefined` is `true` but `null === undefined` is `false`, and `typeof null` is `"object"`. To test for null, write `value === null`; `typeof` cannot tell you.
 
@@ -1101,7 +1293,11 @@ console.log(profilePicture);        // null
 console.log(typeof profilePicture); // object   <-- known JS quirk!
 ```
 
+<<<<<<< HEAD
 `13_Null.js` and `18_undefined.js` are two-line practice files: one variable left `undefined`, one set to `null`.
+=======
+`13_Null.js` and `18_Undefined.js` are two-line practice files: one variable left `undefined`, one set to `null`.
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 
 ### 14: Number Literals: Bases and Exponents
 
@@ -1110,7 +1306,11 @@ console.log(typeof profilePicture); // object   <-- known JS quirk!
 **Why:** Hex shows up in colour codes (`0xFF0000`), exponent form keeps big values readable (`1e6`), and all of them are plain `number` underneath, so they mix freely.
 
 **Q&A: why use this?**
+<<<<<<< HEAD
 - **Q: When do I reach for it?** A: Hex for colours and byte values, exponent form for very large or very small numbers, plain decimal for everything else.
+=======
+- **Q: When do you reach for it?** A: Hex for colours and byte values, exponent form for very large or very small numbers, plain decimal for everything else.
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 - **Q: What does it replace?** A: Java's `int`, `long`, `float` and `double`. JavaScript has one `number` type (a 64-bit float), so `typeof 0xFF` is `"number"` and `5.` is the same value as `5`.
 - **Q: What's the gotcha?** A: Always write octal with the `0o` prefix. A legacy leading zero (`017`) silently means 15 in a normal script and is a `SyntaxError` in strict mode. And skip `.5` and `5.`: they are valid but easy to misread.
 
@@ -1160,7 +1360,11 @@ console.log(typeof h);                     // number
 **Why:** Separators make long numbers readable at a glance, and BigInt keeps very large integers exact where `number` would silently round them.
 
 **Q&A: why use this?**
+<<<<<<< HEAD
 - **Q: When do I reach for it?** A: Separators in any long constant (`const TIMEOUT_MS = 30_000`). BigInt when an integer can go past `Number.MAX_SAFE_INTEGER` (9,007,199,254,740,991), for example 64-bit database IDs.
+=======
+- **Q: When do you reach for it?** A: Separators in any long constant (`const TIMEOUT_MS = 30_000`). BigInt when an integer can go past `Number.MAX_SAFE_INTEGER` (9,007,199,254,740,991), for example 64-bit database IDs.
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 - **Q: What does it replace?** A: Java's `BigInteger`, but with literal syntax (`10n`) and the normal operators (`+`, `*`, `/`) instead of method calls.
 - **Q: What's the gotcha?** A: You cannot mix the two types: `1n + 1` throws `TypeError: Cannot mix BigInt and other types`. And separators only work in code: `Number("1_000")` is `NaN`.
 
@@ -1175,7 +1379,11 @@ flowchart TD
 ```
 
 ```js
+<<<<<<< HEAD
 // 03_chapter_JS_Literals/16_Numbers_PART2.js
+=======
+// 03_chapter_JS_Literals/16_Numbers_Part2.js
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 let million = 1_000_000;      // same as 1000000
 let binarySep = 0b1010_0001;
 let hexSep = 0xFF_FF;
@@ -1197,7 +1405,11 @@ console.log("typeof BigInt:", typeof big);    // bigint
 **Why:** JavaScript never throws on bad arithmetic. It returns one of these values and keeps going, so a test can quietly compute `NaN` unless you check for it.
 
 **Q&A: why use this?**
+<<<<<<< HEAD
 - **Q: When do I reach for it?** A: Whenever you convert page text to a number (`Number(priceText)`), check the result with `Number.isNaN()` before you assert on it.
+=======
+- **Q: When do you reach for it?** A: Whenever you convert page text to a number (`Number(priceText)`), check the result with `Number.isNaN()` before you assert on it.
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 - **Q: What does it replace?** A: Java's `ArithmeticException` on integer divide-by-zero. JavaScript has no arithmetic exceptions; you get `Infinity` or `NaN` back instead.
 - **Q: What's the gotcha?** A: `NaN` is not equal to anything, itself included: `NaN === NaN` is `false`. Use `Number.isNaN(x)`. The older global `isNaN("hello")` returns `true` because it converts the string first.
 
@@ -1237,7 +1449,11 @@ console.log("typeof NaN:", typeof NaN);           // "number" (quirky!)
 **Why:** Operators behave differently depending on the types of their operands, so the type list comes before the operator lessons.
 
 **Q&A: why use this?**
+<<<<<<< HEAD
 - **Q: When do I reach for it?** A: Whenever an operator gives a surprising result, ask "what types are the operands?" first. `"5" + 1` is `"51"`, but `"5" - 1` is `4`.
+=======
+- **Q: When do you reach for it?** A: Whenever an operator gives a surprising result, ask "what types are the operands?" first. `"5" + 1` is `"51"`, but `"5" - 1` is `4`.
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 - **Q: What does it replace?** A: Java's long list of numeric types (`byte`, `short`, `int`, `long`, `float`, `double`, `char`). JavaScript collapses them into `number` and `bigint` and has no `char`.
 - **Q: What's the gotcha?** A: Arrays, `NaN` and `Infinity` are not types of their own. Arrays are objects (`typeof []` is `"object"`, so use `Array.isArray()`), and `NaN` and `Infinity` are values of type `number`.
 
@@ -1278,7 +1494,11 @@ console.log(typeof NaN);          // number
 **Why:** Counters, running totals and retry loops in tests all update a variable from its own previous value.
 
 **Q&A: why use this?**
+<<<<<<< HEAD
 - **Q: When do I reach for it?** A: Every time you store or update a value. For updates, the compound forms say the same thing in less code: `x1 += 5` is `x1 = x1 + 5`.
+=======
+- **Q: When do you reach for it?** A: Every time you store or update a value. For updates, the compound forms say the same thing in less code: `x1 += 5` is `x1 = x1 + 5`.
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 - **Q: What does it replace?** A: The same `=` and compound operators as Java, minus the type check. JavaScript lets `x` go from `10` to `"PrrammodDutta"` without complaint; TypeScript brings that check back.
 - **Q: What's the gotcha?** A: `=` assigns, `==` and `===` compare. `if (x = 5)` assigns 5 and is always true, a classic bug that JavaScript does not flag.
 
@@ -1298,7 +1518,11 @@ flowchart LR
 | `**=` | `x = x ** n` | `x **= 2` | 100 |
 
 ```js
+<<<<<<< HEAD
 // 04_chapter_JS_Operators/20_Assigment_Op.js
+=======
+// 04_chapter_JS_Operators/20_Assignment_Op.js
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 let x = 10;
 x = "PrrammodDutta";   // let allows a new value, even a new type
 console.log(x);        // PrrammodDutta
@@ -1318,7 +1542,11 @@ console.log(x1);       // 20
 **Why:** Tests compute expected values all the time (totals, page counts, even/odd rows), and `%` answers "is this even?" in one expression.
 
 **Q&A: why use this?**
+<<<<<<< HEAD
 - **Q: When do I reach for it?** A: `%` for even/odd checks (`n % 2 === 0` means even), `**` for powers (`2 ** 3` is 8), and `/` with `Math.ceil` for page counts (`Math.ceil(25 / 10)` is 3 pages).
+=======
+- **Q: When do you reach for it?** A: `%` for even/odd checks (`n % 2 === 0` means even), `**` for powers (`2 ** 3` is 8), and `/` with `Math.ceil` for page counts (`Math.ceil(25 / 10)` is 3 pages).
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 - **Q: What does it replace?** A: Java's integer division: in Java `10 / 3` is `3`, in JavaScript it is `3.3333333333333335`. Use `Math.floor()` or `Math.trunc()` to drop the decimals. `**` replaces `Math.pow()`.
 - **Q: What's the gotcha?** A: `%` keeps the sign of the left side: `-7 % 2` is `-1`, so the odd check `n % 2 == 1` fails for negative numbers. Write `n % 2 !== 0` for odd.
 
@@ -1330,7 +1558,11 @@ flowchart TD
 ```
 
 ```js
+<<<<<<< HEAD
 // 04_chapter_JS_Operators/21_Arithematic_Op.js
+=======
+// 04_chapter_JS_Operators/21_Arithmetic_Op.js
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 let a = 10;
 let b = 3;
 
@@ -1359,7 +1591,11 @@ console.log(a ** b);  // 1000 (10^3)
 **Why:** Assertions are comparisons, and loose equality can let a wrong value pass: `5 == "5"` is `true`.
 
 **Q&A: why use this?**
+<<<<<<< HEAD
 - **Q: When do I reach for it?** A: Use `===` and `!==` by default. Playwright's `expect(x).toBe(y)` is strict as well (it uses `Object.is`), so `expect("5").toBe(5)` fails.
+=======
+- **Q: When do you reach for it?** A: Use `===` and `!==` by default. Playwright's `expect(x).toBe(y)` is strict as well (it uses `Object.is`), so `expect("5").toBe(5)` fails.
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 - **Q: What does it replace?** A: Java's `==` vs `.equals()` split. In JavaScript, `===` compares primitive values directly, so `"abc" === "abc"` is `true` with no `.equals()` call.
 - **Q: What's the gotcha?** A: `>=` is not simply "`>` or `==`": `null >= 0` is `true` while `null == 0` is `false`, because the relational operators convert `null` to `0` and `==` does not.
 
@@ -1377,7 +1613,11 @@ flowchart TD
 | `!==` | Strict not equal | `5 !== "5"` | `true` |
 
 ```js
+<<<<<<< HEAD
 // 04_chapter_JS_Operators/22_Comparsion_Op.js (excerpt)
+=======
+// 04_chapter_JS_Operators/22_Comparison_Op.js (excerpt)
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 console.log(3 > 4);      // false
 console.log(3 < 4);      // true
 console.log(4 >= 4);     // true
@@ -1399,7 +1639,11 @@ console.log(5 === 5);    // true
 **Why:** Real conditions are rarely a single check: "logged in AND cart not empty", "on staging OR on dev".
 
 **Q&A: why use this?**
+<<<<<<< HEAD
 - **Q: When do I reach for it?** A: Combining conditions in an `if`, and `||` for defaults: `const baseUrl = process.env.BASE_URL || "http://localhost:3000"`.
+=======
+- **Q: When do you reach for it?** A: Combining conditions in an `if`, and `||` for defaults: `const baseUrl = process.env.BASE_URL || "http://localhost:3000"`.
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 - **Q: What does it replace?** A: The same symbols as Java, but JavaScript returns one of the operands, not always a boolean: `"a" && "b"` is `"b"` and `null || "guest"` is `"guest"`. Both short-circuit: the right side only runs when it is needed.
 - **Q: What's the gotcha?** A: `||` treats every falsy value (`0`, `""`, `null`, `undefined`, `NaN`, `false`) as missing, so `0 || 5` is `5`. When `0` or `""` is a valid value, use `??` instead: `0 ?? 5` is `0`.
 
@@ -1439,7 +1683,11 @@ console.log(0 ?? 5);           // 0, ?? only replaces null/undefined
 **Why:** These are the classic interview traps, and the same conversion can make a test pass when the page shows `""` where you expected `0`.
 
 **Q&A: why use this?**
+<<<<<<< HEAD
 - **Q: When do I reach for it?** A: In interviews, and when reviewing code that uses `==`. The fix is always the same: switch to `===`.
+=======
+- **Q: When do you reach for it?** A: In interviews, and when reviewing code that uses `==`. The fix is always the same: switch to `===`.
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 - **Q: What does it replace?** A: Guessing. The rule: when one side is a number, `==` converts the other side to a number (`""` becomes `0`, `"0"` becomes `0`); two strings are compared as text, character by character.
 - **Q: What's the gotcha?** A: The same rule creates more traps: `[] == false` is `true`, `null == 0` is `false` while `null >= 0` is `true`, and `NaN == NaN` is `false`.
 
@@ -1453,7 +1701,11 @@ flowchart TD
 ```
 
 ```js
+<<<<<<< HEAD
 // 04_chapter_JS_Operators/24_Confusing_Comparsion.js
+=======
+// 04_chapter_JS_Operators/24_Confusing_Comparison.js
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 // Rule of thumb:
 //   ==   → loose equality  (does type coercion, surprising)
 //   ===  → strict equality (no coercion, what you usually want)
@@ -1476,7 +1728,11 @@ console.log("" === "0"); // false
 **Why:** Test logs, error messages and URLs are built from pieces, and how you join them decides whether the output reads well or turns into `"Hello12"`.
 
 **Q&A: why use this?**
+<<<<<<< HEAD
 - **Q: When do I reach for it?** A: Template literals for anything with a variable in it (`` `${baseUrl}/login` ``), `+=` to build a string step by step, and `console.log(a, b, c)` with commas for quick debugging, since it puts the spaces in for you.
+=======
+- **Q: When do you reach for it?** A: Template literals for anything with a variable in it (`` `${baseUrl}/login` ``), `+=` to build a string step by step, and `console.log(a, b, c)` with commas for quick debugging, since it puts the spaces in for you.
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 - **Q: What does it replace?** A: Java's `String.format()` and long `"a" + b + "c"` chains. Template literals can also span several lines without `\n`.
 - **Q: What's the gotcha?** A: `+` works left to right and switches to text the moment it meets a string: `1 + 2 + "Hello"` is `"3Hello"`, but `"Hello" + 1 + 2` is `"Hello12"`. A template literal avoids the surprise: `` `Hello ${1 + 2}` `` is `"Hello 3"`.
 
@@ -1510,7 +1766,11 @@ console.log(`What is the SLA time ? - ${sla}`);  // What is the SLA time ? - 100
 **Why:** Tests constantly choose between two values (PASS or FAIL, headless or headed, prod or staging URL), and a ternary does it in one line you can assign straight to a variable.
 
 **Q&A: why use this?**
+<<<<<<< HEAD
 - **Q: When do I reach for it?** A: When both branches produce a value and the condition is short: `actual === expected ? "✅ PASS" : "❌ FAIL"`. Use a full `if/else` when a branch has to do several things.
+=======
+- **Q: When do you reach for it?** A: When both branches produce a value and the condition is short: `actual === expected ? "✅ PASS" : "❌ FAIL"`. Use a full `if/else` when a branch has to do several things.
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 - **Q: What does it replace?** A: A five-line `if/else` whose only job is to set one variable. Java has the same `? :` operator.
 - **Q: What's the gotcha?** A: Watch the boundary. `age > 18 ? "Yes" : "No"` answers "No" for an 18-year-old; if 18 should pass, write `age >= 18`. That is boundary value analysis, the same check you would run on a form field.
 
@@ -1542,7 +1802,11 @@ console.log(testResult);  // ✅ PASS
 **Why:** Interviewers ask for exactly these one-liners, and they are the same lines you will write in a Playwright config.
 
 **Q&A: why use this?**
+<<<<<<< HEAD
 - **Q: When do I reach for it?** A: Config-style decisions made once at the top of a file. The `playwright.config.ts` that `npm init playwright` generates does it too: `retries: process.env.CI ? 2 : 0`.
+=======
+- **Q: When do you reach for it?** A: Config-style decisions made once at the top of a file. The `playwright.config.ts` that `npm init playwright` generates does it too: `retries: process.env.CI ? 2 : 0`.
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 - **Q: What does it replace?** A: Hard-coding one environment and editing the file before every run.
 - **Q: What's the gotcha?** A: `condition ? true : false` (`33_IQ.js`) is redundant: if `condition` is already a boolean, just write `condition`. If it might not be, use `Boolean(condition)`.
 
@@ -1588,7 +1852,11 @@ console.log(isSKMale);                    // true
 **Why:** Sorting a value into categories (HTTP status class, temperature band, age rules) is common in test reports and logs.
 
 **Q&A: why use this?**
+<<<<<<< HEAD
 - **Q: When do I reach for it?** A: Three or four ordered bands, written one condition per line as in `35_IQ.js`. The first true condition wins, so order the checks from smallest to largest (or the reverse) and never mix the two.
+=======
+- **Q: When do you reach for it?** A: Three or four ordered bands, written one condition per line as in `35_IQ.js`. The first true condition wins, so order the checks from smallest to largest (or the reverse) and never mix the two.
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 - **Q: What does it replace?** A: An `if / else if / else` chain, or a `switch`, whose only job is to assign one variable.
 - **Q: What's the gotcha?** A: Readability drops fast. A ternary nested in the middle, as in `34_Nested_Ternary.js`, is harder to follow than a flat chain, and past three branches most style guides (and ESLint's `no-nested-ternary` rule) prefer `if/else`.
 
@@ -1626,7 +1894,11 @@ console.log(`Status ${statusCode}: ${category}`);   // Status 404: Client Error
 **Why:** When a value comes from outside your code (page text, JSON, environment variables), `typeof` is the one-word check that tells you what you actually received.
 
 **Q&A: why use this?**
+<<<<<<< HEAD
 - **Q: When do I reach for it?** A: To guard input before using it: `if (typeof price === "number")`. The result is a string, so compare it with a string.
+=======
+- **Q: When do you reach for it?** A: To guard input before using it: `if (typeof price === "number")`. The result is a string, so compare it with a string.
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 - **Q: What does it replace?** A: Java's `instanceof` and `getClass()`. JavaScript's `typeof` works on any value, and even on a variable that was never declared (`typeof notDeclared` is `"undefined"`, no error).
 - **Q: What's the gotcha?** A: The classic interview twist: `typeof typeof 123` is `"string"`, because the inner `typeof` already returned the string `"number"`. And remember the two odd answers: `typeof null` is `"object"` and `typeof function () {}` is `"function"`.
 
@@ -1671,7 +1943,11 @@ console.log(typeof typeof 123);  // string
 **Why:** Loop counters and retry counters use these every day, and pre vs post decides which value the surrounding expression actually sees.
 
 **Q&A: why use this?**
+<<<<<<< HEAD
 - **Q: When do I reach for it?** A: Standalone counters like `i++` in a `for` loop or `retries++`, where pre vs post makes no difference because nothing reads the expression's value.
+=======
+- **Q: When do you reach for it?** A: Standalone counters like `i++` in a `for` loop or `retries++`, where pre vs post makes no difference because nothing reads the expression's value.
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 - **Q: What does it replace?** A: `a = a + 1` and `a += 1`. The operators and the pre/post rules are the same as in Java.
 - **Q: What's the gotcha?** A: Only variables can change: `5++` is a `SyntaxError`, and `++` on a `const` throws `TypeError: Assignment to constant variable.` Also, `++` converts strings: `let s = "5"; s++` leaves `s` as the number `6`.
 
@@ -1693,7 +1969,11 @@ flowchart LR
 | `let b = a--;` | 10 | 9 |
 
 ```js
+<<<<<<< HEAD
 // 05_chapter_JS_Incre_Decr_Op/38_ID_Op.js: pre-increment
+=======
+// 05_chapter_JS_Incre_decre_Op/38_ID_Op.js: pre-increment
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 let a = 10;
 let b = ++a;          // a becomes 11, then b gets 11
 console.log(b, a);    // 11 11
@@ -1703,7 +1983,11 @@ let c = 10;
 let d = c++;          // d gets 10, then c becomes 11
 console.log(d, c);    // 10 11
 
+<<<<<<< HEAD
 // 43_De.js and 44.js: the same rules with --
+=======
+// 43_De.js and 44_IQ.js: the same rules with --
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 let e = 10;
 console.log(--e, e);  // 9 9
 let f = 10;
@@ -1717,7 +2001,11 @@ console.log(f--, f);  // 10 9
 **Why:** These are favourite interview questions precisely because guessing fails and tracing works.
 
 **Q&A: why use this?**
+<<<<<<< HEAD
 - **Q: When do I reach for it?** A: In interviews. In real code, keep one `++` per statement so nobody has to trace it.
+=======
+- **Q: When do you reach for it?** A: In interviews. In real code, keep one `++` per statement so nobody has to trace it.
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 - **Q: What does it replace?** A: Guessing. Trace with two columns: the value each operand uses, and the variable after that step.
 - **Q: What's the gotcha?** A: Each `++` updates the variable immediately, so operands further right see the new value. In `++a + a`, the second `a` is already 11.
 
@@ -1733,7 +2021,11 @@ flowchart LR
 | `i++ + ++i` (i = 1) | 1 + 3 | 4 | i = 3 |
 
 ```js
+<<<<<<< HEAD
 // 05_chapter_JS_Incre_Decr_Op/40_IQ.js
+=======
+// 05_chapter_JS_Incre_decre_Op/40_IQ.js
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 let a = 10;
 console.log(++a + a);        // 22  (11 + 11)
 console.log(a);              // 11
@@ -1756,7 +2048,11 @@ console.log(result, i);      // 4 3
 **Why:** API responses and config values are often missing, and `??` supplies a safe default without throwing away real values like `0` or `""`.
 
 **Q&A: why use this?**
+<<<<<<< HEAD
 - **Q: When do I reach for it?** A: Defaults for data that may be absent: `let responsedata = api_response ?? "{}"`. Its sibling `??=` assigns only when the variable is null or undefined: `timeout ??= 30_000`.
+=======
+- **Q: When do you reach for it?** A: Defaults for data that may be absent: `let responsedata = api_response ?? "{}"`. Its sibling `??=` assigns only when the variable is null or undefined: `timeout ??= 30_000`.
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 - **Q: What does it replace?** A: `||` for defaults. `||` also replaces `0`, `""` and `false`; `??` only replaces `null` and `undefined`. So `0 || 5` is `5`, but `0 ?? 5` is `0`.
 - **Q: What's the gotcha?** A: You cannot mix `??` with `||` or `&&` without parentheses: `a || b ?? c` is a `SyntaxError`. Write `(a || b) ?? c`.
 
@@ -1776,7 +2072,11 @@ flowchart TD
 | `"Pramod"` | `"Pramod"` | `"Pramod"` |
 
 ```js
+<<<<<<< HEAD
 // 05_chapter_JS_Incre_Decr_Op/45_Nullish.js (commented examples switched on)
+=======
+// 05_chapter_JS_Incre_decre_Op/45_Nullish.js (commented examples switched on)
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
 let amul = null;
 let val = amul ?? "NANDANI Milk";
 console.log(val);            // NANDANI Milk
@@ -1792,6 +2092,7 @@ console.log(responsedata1);  // Pramod
 
 ---
 
+<<<<<<< HEAD
 ## Chapter 06: if, else and else if
 
 ### 46: if and else
@@ -6883,3 +7184,9 @@ Short explainers kept in [00_learning/](00_learning/), written while working thr
 ## Coming Up
 
 - **Chapter 24: Playwright** and **Chapter 35: Abstract Classes** continue.
+=======
+## Coming Up
+
+- **Chapter 05: Increment, Decrement and Nullish** continues.
+- Then TypeScript, then Playwright.
+>>>>>>> 4358e2bb2722b8074dc6fab0868281fd38d7147a
